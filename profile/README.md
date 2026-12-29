@@ -7,6 +7,7 @@ Aeon is an attempt to provide a fully object-oriented abstraction over DateTime 
 * 8.3 - ✅
 * 8.4 - ✅
 * 8.5 - ✅
+* 8.6 - ✅
 
 ## Community 
 
